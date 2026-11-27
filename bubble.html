@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bubble Sort Visualizer</title>
+  <link rel="stylesheet" href="bubble.css">
+</head>
+<body>
+  <!-- Sahifalararo o'tish tugmasi -->
+  <a href="index.html" class="switch-btn">← Solar System</a>
+
+  <div class="container">
+    <header>
+      <h1>BUBBLE SORT</h1>
+      <p class="subtitle">Repeatedly swaps adjacent out-of-order pairs, letting larger values bubble toward the end.</p>
+      <div class="badges">
+        <span class="badge time">TIME <b>O(n²)</b></span>
+        <span class="badge space">SPACE <b>O(1)</b></span>
+      </div>
+    </header>
+
+    <!-- O'rgimchak-odam va bloklar sahnasi -->
+    <div class="stage">
+      <canvas id="sortCanvas" width="620" height="290"></canvas>
+    </div>
+
+    <!-- Joriy amal matni -->
+    <div id="action-text" class="action-text">Ready to sort</div>
+
+    <!-- Boshqaruv tugmalari -->
+    <div class="controls">
+      <button id="start-btn">▶ Start</button>
+      <button id="shuffle-btn">↻ Shuffle</button>
+      <label>Speed: <input type="range" id="speed" min="1" max="5" value="3"></label>
+    </div>
+
+    <!-- Python kodi va qatorlar yoritilishi -->
+    <div class="code-box">
+      <div class="code-line" data-line="1"><span>1</span>def bubble_sort(a):</div>
+      <div class="code-line" data-line="2"><span>2</span>    n = len(a)</div>
+      <div class="code-line" data-line="3"><span>3</span>    for p in range(n - 1):</div>
+      <div class="code-line" data-line="4"><span>4</span>        swapped = False</div>
+      <div class="code-line" data-line="5"><span>5</span>        for i in range(n - 1 - p):</div>
+      <div class="code-line" data-line="6"><span>6</span>            if a[i] &gt; a[i + 1]:</div>
+      <div class="code-line" data-line="7"><span>7</span>                a[i], a[i + 1] = a[i + 1], a[i]</div>
+      <div class="code-line" data-line="8"><span>8</span>                swapped = True</div>
+      <div class="code-line" data-line="9"><span>9</span>        if not swapped:</div>
+      <div class="code-line" data-line="10"><span>10</span>            break</div>
+    </div>
+  </div>
+
+  <script src="bubble.js"></script>
+</body>
+</html>
